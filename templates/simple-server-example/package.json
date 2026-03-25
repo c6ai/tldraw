@@ -40,14 +40,14 @@
 		"@tldraw/sync": "latest",
 		"@tldraw/sync-core": "latest",
 		"@vitejs/plugin-react-swc": "^3.7.0",
-		"fastify": "^4.28.1",
+		"fastify": "^5.8.3",
 		"itty-router": "^5.0.17",
 		"react": "^18.2.0",
 		"react-dom": "^18.2.0",
 		"react-router-dom": "^6.24.1",
 		"tldraw": "latest",
 		"unfurl.js": "^6.4.0",
-		"vite": "^5.4.10",
+		"vite": "^5.4.21",
 		"ws": "^8.16.0"
 	}
 }
