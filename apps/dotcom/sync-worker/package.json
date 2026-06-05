@@ -32,7 +32,7 @@
 		"@tldraw/worker-shared": "workspace:*",
 		"itty-router": "^5.0.18",
 		"jose": "^5.9.6",
-		"kysely": "^0.27.5",
+		"kysely": "^0.29.2",
 		"pg": "^8.13.1",
 		"postgres": "patch:postgres@npm%3A3.4.5#~/.yarn/patches/postgres-npm-3.4.5-8a680ccbcd.patch",
 		"react": "^18.3.1",
